@@ -4,6 +4,8 @@ The Hover Phone phone app (Google Play, `com.orderecm.hoverphone.phone`) mirrors
 
 **Download:** [hoverphone-headset-0.9.0.apk](https://github.com/saadh2021/hoverphone-reviewer/releases/download/v0.9.0/hoverphone-headset-0.9.0.apk)
 
+**Video (2:50):** [how Hover Phone uses screen sharing and the accessibility service](https://saadh2021.github.io/hoverphone-reviewer/hoverphone-permissions.mp4). It was filmed on two emulators on a busy PC, so the delay it shows is longer than normal.
+
 There is no account, sign-in or payment.
 
 ## What you need
